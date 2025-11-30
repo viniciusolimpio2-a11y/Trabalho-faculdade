@@ -1,0 +1,25 @@
+# GameStore Pro – Scripts SQL
+
+Repositório destinado à Experiência Prática 4 da disciplina de Banco de Dados.
+
+## 📌 Conteúdo do Repositório
+
+Este repositório contém:
+
+- `INSERT.sql` – Inserção de dados nas tabelas principais.
+- `SELECT.sql` – Consultas SQL utilizando WHERE, ORDER BY, JOIN e LIMIT.
+- `UPDATE.sql` – Atualizações com condições.
+- `DELETE.sql` – Exclusões com integridade.
+  
+Todos os scripts foram criados com base no minimundo e modelo lógico do projeto **GameStore Pro**.
+
+---
+
+## ▶️ Como Executar
+
+1. Abra MySQL Workbench ou PgAdmin.  
+2. Crie o banco de dados e as tabelas conforme o DER anterior.  
+3. Execute os arquivos nesta ordem:
+
+
+
